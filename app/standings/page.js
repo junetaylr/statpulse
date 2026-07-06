@@ -16,7 +16,7 @@ export default function StandingsPage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-white/5 pb-6 gap-6">
         <h2 className="text-3xl font-bold tracking-tight text-white">
-          NBA <span className="text-red-500">June Test</span>
+          NBA <span className="text-red-500">Standings</span>
         </h2>
 
         {/* View Toggle */}
